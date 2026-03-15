@@ -1,0 +1,380 @@
+{
+    "categories": [
+        {
+            "category_name": "Air Purifiers",
+            "plants": [
+                {
+                    "id": "snake_plant",
+                    "name": "Snake Plant",
+                    "temp": {
+                        "min": 20,
+                        "max": 35
+                    },
+                    "humidity": {
+                        "min": 30,
+                        "max": 50
+                    },
+                    "co2_ppm_ideal": 600,
+                    "vpd_kpa": {
+                        "min": 1.0,
+                        "max": 1.5
+                    },
+                    "source": "https://www.picturethisai.com",
+                    "suggestions": {
+                        "low_humidity": "Snake plants handle dry air well, but check for leaf shriveling.",
+                        "high_temp": "Too hot! Move to a shaded area to prevent sun-scorch.",
+                        "stale_air": "Air quality is dropping. Snake plant is working hard, but try opening a window."
+                    }
+                },
+                {
+                    "id": "peace_lily",
+                    "name": "Peace Lily",
+                    "temp": {
+                        "min": 18,
+                        "max": 28
+                    },
+                    "humidity": {
+                        "min": 50,
+                        "max": 70
+                    },
+                    "co2_ppm_ideal": 700,
+                    "vpd_kpa": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "source": "https://www.quirkyplants.co.uk",
+                    "suggestions": {
+                        "low_humidity": "Humidity is low! Mist the leaves to prevent drooping.",
+                        "high_temp": "Peace lilies prefer cooler spots. Move away from heaters.",
+                        "low_air_quality": "Chemical toxins detected. Ensure the soil isn't waterlogged."
+                    }
+                },
+                {
+                    "id": "spider_plant",
+                    "name": "Spider Plant",
+                    "temp": {
+                        "min": 18,
+                        "max": 24
+                    },
+                    "humidity": {
+                        "min": 40,
+                        "max": 60
+                    },
+                    "co2_ppm_ideal": 600,
+                    "vpd_kpa": {
+                        "min": 0.8,
+                        "max": 1.1
+                    },
+                    "source": "https://hgic.clemson.edu",
+                    "suggestions": {
+                        "low_humidity": "Dry air might cause brown tips. Increase room humidity.",
+                        "temp_swing": "Temperature is fluctuating too much for this beginner friend."
+                    }
+                },
+                {
+                    "id": "aloe_vera",
+                    "name": "Aloe Vera",
+                    "temp": {
+                        "min": 20,
+                        "max": 38
+                    },
+                    "humidity": {
+                        "min": 20,
+                        "max": 40
+                    },
+                    "co2_ppm_ideal": 500,
+                    "vpd_kpa": {
+                        "min": 1.2,
+                        "max": 2.0
+                    },
+                    "source": "https://www.garden-id.com",
+                    "suggestions": {
+                        "high_humidity": "Humidity is too high for Aloe. Increase airflow to prevent rot.",
+                        "stagnant_air": "Aloe thrives in fresh air. Check ventilation."
+                    }
+                }
+            ]
+        },
+        {
+            "category_name": "Tropicals",
+            "plants": [
+                {
+                    "id": "orchid_phal",
+                    "name": "Orchid (Phalaenopsis)",
+                    "temp": {
+                        "min": 18,
+                        "max": 29
+                    },
+                    "humidity": {
+                        "min": 50,
+                        "max": 80
+                    },
+                    "co2_ppm_ideal": 800,
+                    "vpd_kpa": {
+                        "min": 0.6,
+                        "max": 1.0
+                    },
+                    "source": "https://secure.aos.org",
+                    "suggestions": {
+                        "low_humidity": "Critical! Orchids need moisture. Use a pebble tray or humidifier.",
+                        "high_vpd": "VPD is high; the orchid is losing water too fast through its leaves.",
+                        "low_temp": "Nighttime drop is good, but keep it above 18°C for blooming."
+                    }
+                },
+                {
+                    "id": "boston_fern",
+                    "name": "Boston Fern",
+                    "temp": {
+                        "min": 18,
+                        "max": 24
+                    },
+                    "humidity": {
+                        "min": 50,
+                        "max": 80
+                    },
+                    "co2_ppm_ideal": 600,
+                    "vpd_kpa": {
+                        "min": 0.5,
+                        "max": 0.9
+                    },
+                    "source": "https://thelittlebotanical.com",
+                    "suggestions": {
+                        "low_humidity": "The humidity hog is thirsty! Mist immediately to avoid browning.",
+                        "high_temp": "Boston ferns hate dry heat. Move to a cooler, steamy spot."
+                    }
+                },
+                {
+                    "id": "monstera",
+                    "name": "Monstera Deliciosa",
+                    "temp": {
+                        "min": 20,
+                        "max": 30
+                    },
+                    "humidity": {
+                        "min": 60,
+                        "max": 80
+                    },
+                    "co2_ppm_ideal": 800,
+                    "vpd_kpa": {
+                        "min": 0.7,
+                        "max": 1.1
+                    },
+                    "source": "https://everglades.farm",
+                    "suggestions": {
+                        "low_humidity": "Leaves might not develop slits (fenestration) if air is too dry.",
+                        "low_air_quality": "Wipe the large leaves to help the Monstera breathe and clean the air."
+                    }
+                }
+            ]
+        },
+        {
+            "category_name": "Office Plants",
+            "plants": [
+                {
+                    "id": "golden_pothos",
+                    "name": "Golden Pothos",
+                    "temp": {
+                        "min": 18,
+                        "max": 27
+                    },
+                    "humidity": {
+                        "min": 40,
+                        "max": 60
+                    },
+                    "co2_ppm_ideal": 600,
+                    "vpd_kpa": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "source": "https://www.provenwinners.com",
+                    "suggestions": {
+                        "general": "Conditions are stable. Pothos is effectively scrubbing your office air."
+                    }
+                },
+                {
+                    "id": "zz_plant",
+                    "name": "ZZ Plant",
+                    "temp": {
+                        "min": 15,
+                        "max": 32
+                    },
+                    "humidity": {
+                        "min": 30,
+                        "max": 50
+                    },
+                    "co2_ppm_ideal": 500,
+                    "vpd_kpa": {
+                        "min": 1.0,
+                        "max": 1.5
+                    },
+                    "source": "https://community.pulsegrow.com",
+                    "suggestions": {
+                        "extreme_heat": "Even the ZZ plant has limits. Move away from the server room heat!"
+                    }
+                },
+                {
+                    "id": "rubber_plant",
+                    "name": "Rubber Plant",
+                    "temp": {
+                        "min": 18,
+                        "max": 27
+                    },
+                    "humidity": {
+                        "min": 40,
+                        "max": 60
+                    },
+                    "co2_ppm_ideal": 800,
+                    "vpd_kpa": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "source": "https://www.leonandgeorge.com",
+                    "suggestions": {
+                        "low_temp": "Rubber plants are sensitive to cold drafts. Move away from windows.",
+                        "low_air_quality": "Dust on leaves reduces air purification. Wipe leaves with a damp cloth.",
+                        "general": "Ideal conditions for oxygen production!"
+                    }
+                }
+            ]
+        },
+        {
+            "category_name": "Kitchen Herbs",
+            "plants": [
+                {
+                    "id": "basil",
+                    "name": "Basil",
+                    "temp": {
+                        "min": 22,
+                        "max": 30
+                    },
+                    "humidity": {
+                        "min": 40,
+                        "max": 60
+                    },
+                    "co2_ppm_ideal": 850,
+                    "vpd_kpa": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "source": "https://www.mdpi.com",
+                    "suggestions": {
+                        "low_temp": "Cold shock! Basil will wilt if it drops below 15°C.",
+                        "high_co2": "High CO2 detected. Great for growth, but ensure it has bright light!"
+                    }
+                },
+                {
+                    "id": "coriander",
+                    "name": "Coriander",
+                    "temp": {
+                        "min": 15,
+                        "max": 25
+                    },
+                    "humidity": {
+                        "min": 40,
+                        "max": 60
+                    },
+                    "co2_ppm_ideal": 550,
+                    "vpd_kpa": {
+                        "min": 0.9,
+                        "max": 1.3
+                    },
+                    "source": "https://www.researchgate.net",
+                    "suggestions": {
+                        "high_temp": "Alert: Bolting risk! Harvest leaves now before it turns bitter."
+                    }
+                },
+                {
+                    "id": "tulsi",
+                    "name": "Tulsi (Holy Basil)",
+                    "temp": {
+                        "min": 20,
+                        "max": 35
+                    },
+                    "humidity": {
+                        "min": 50,
+                        "max": 70
+                    },
+                    "co2_ppm_ideal": 600,
+                    "vpd_kpa": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "source": "https://www.thaiscience.info",
+                    "suggestions": {
+                        "low_temp": "Tulsi loves warmth. Keep it in a sunny, warm spot.",
+                        "low_humidity": "Dry air can attract pests. Increase humidity to keep Tulsi healthy."
+                    }
+                },
+                {
+                    "id": "mint",
+                    "name": "Mint",
+                    "temp": {
+                        "min": 13,
+                        "max": 24
+                    },
+                    "humidity": {
+                        "min": 60,
+                        "max": 70
+                    },
+                    "co2_ppm_ideal": 600,
+                    "vpd_kpa": {
+                        "min": 0.7,
+                        "max": 1.0
+                    },
+                    "source": "https://pureco2.com.au",
+                    "suggestions": {
+                        "low_humidity": "Mint loves moisture! The air is too dry; mist the plant frequently.",
+                        "high_temp": "Mint prefers cooler feet. Move to a spot with less direct afternoon sun.",
+                        "general": "High humidity detected—your mint will be extra aromatic today."
+                    }
+                },
+                {
+                    "id": "rosemary",
+                    "name": "Rosemary",
+                    "temp": {
+                        "min": 18,
+                        "max": 28
+                    },
+                    "humidity": {
+                        "min": 40,
+                        "max": 55
+                    },
+                    "co2_ppm_ideal": 500,
+                    "vpd_kpa": {
+                        "min": 1.2,
+                        "max": 1.6
+                    },
+                    "source": "https://pureco2.com.au",
+                    "suggestions": {
+                        "high_humidity": "Warning: High humidity risk! Rosemary needs dry air to prevent powdery mildew.",
+                        "stagnant_air": "Air quality is stagnant. Turn on a fan to improve circulation for your Rosemary.",
+                        "general": "Dry, warm air detected—perfect Mediterranean climate for Rosemary."
+                    }
+                },
+                {
+                    "id": "curry_leaf",
+                    "name": "Curry Leaf",
+                    "temp": {
+                        "min": 21,
+                        "max": 32
+                    },
+                    "humidity": {
+                        "min": 50,
+                        "max": 70
+                    },
+                    "co2_ppm_ideal": 600,
+                    "vpd_kpa": {
+                        "min": 0.8,
+                        "max": 1.2
+                    },
+                    "source": "https://greg.app",
+                    "suggestions": {
+                        "low_temp": "Critical: Curry leaf is a tropical plant. It will go dormant if temp stays below 15°C.",
+                        "low_humidity": "The leaves may lose their shine. Increase humidity to mimic tropical air.",
+                        "general": "Steady warmth and humidity are keeping your Curry Leaf thriving."
+                    }
+                }
+            ]
+        }
+    ]
+}
